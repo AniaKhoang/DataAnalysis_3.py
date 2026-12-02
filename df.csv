@@ -1,0 +1,6 @@
+id,name,age,salary,department,hiredate,is_active
+1,Ирина,28,65000,Analytics,2018-11-03,True
+2,Павел,31,72000,Finance,2021-06-14,True
+3,София,26,58000,Support,2022-09-05,False
+4,Дмитрий,35,91000,Marketing,2017-04-21,True
+5,Ксения,29,67000,Analytics,2020-12-08,False
